@@ -57,12 +57,5 @@
   "C_Cpp_Runner.useLinkTimeOptimization": false,
   "C_Cpp_Runner.msvcSecureNoWarnings": false,
   "debug.openDebug": "neverOpen",
-  "terminal.integrated.inheritEnv": false,
-  "task.allowAutomaticTasks": true,
-  "tasks": {
-    "label": "lint on open",
-    "type": "shell",
-    "command": "npm run lint",
-    "runOn": "folderOpen"
-  }
+  "terminal.integrated.inheritEnv": false
 }
